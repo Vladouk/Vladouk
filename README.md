@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Vlad 👋
 
-<!--
-**Vladouk/Vladouk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack developer based in Poland focused on building Telegram Mini Apps, CRM systems, booking platforms, and e-commerce solutions.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Node.js
+* PostgreSQL
+* Prisma
+* Express.js
+* React
+* Docker
+* Telegram Bot API
+
+## Featured Projects
+
+### Manicure Booking Platform
+
+Production-ready Telegram Mini App booking and CRM platform with analytics, referral system, admin dashboard, and PostgreSQL backend.
+
+### Telegram Commerce Platform
+
+Telegram Mini App e-commerce system with AI integrations, payments, product management, CRM features, and delivery workflows.
+
+## Currently Learning
+
+* Backend architecture
+* Docker & deployment
+* System design
+* Scalable PostgreSQL systems
